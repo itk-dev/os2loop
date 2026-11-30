@@ -11,8 +11,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 ## [1.5.4] - 2026-11-30
 
 - Updated Drupal core to 11.4.14 (security update).
-- Updated symfony/* (7.4.22 to 7.4.25), twig/twig 3.31.1, twig/html-extra 3.31.1
-  and league/csv 9.30.0 (security updates).
+- Updated the symfony/* packages (components to 7.4.22-7.4.25), twig/twig 3.31.1,
+  twig/html-extra 3.31.1 and league/csv 9.30.0 (security updates).
 - Updated the itkdev-docker templates. nginx blocks the Drupal maintenance
   scripts and sends only valid CSS and JS aggregate names to PHP.
 
