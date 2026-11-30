@@ -8,6 +8,14 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.4] - 2026-11-30
+
+- Updated Drupal core to 11.4.14 (security update).
+- Updated the symfony/* packages (components to 7.4.22-7.4.25), twig/twig 3.31.1,
+  twig/html-extra 3.31.1 and league/csv 9.30.0 (security updates).
+- Updated the itkdev-docker templates. nginx blocks the Drupal maintenance
+  scripts and sends only valid CSS and JS aggregate names to PHP.
+
 ## [1.5.3] - 2026-11-19
 
 - [PR-412](https://github.com/itk-dev/os2loop/pull/412)
@@ -202,7 +210,9 @@ tab
 - [LOOP-2056](https://leantime.itkdev.dk/dashboard/home#/tickets/showTicket/2056):
 Create new frontpage with fixtures.
 
-[Unreleased]: https://github.com/itk-dev/os2loop/compare/1.5.2...HEAD
+[Unreleased]: https://github.com/itk-dev/os2loop/compare/1.5.4...HEAD
+[1.5.4]: https://github.com/itk-dev/os2loop/compare/1.5.3...1.5.4
+[1.5.3]: https://github.com/itk-dev/os2loop/compare/1.5.2...1.5.3
 [1.5.2]: https://github.com/itk-dev/os2loop/compare/1.5.1...1.5.2
 [1.5.1]: https://github.com/itk-dev/os2loop/compare/1.5.0...1.5.1
 [1.5.0]: https://github.com/itk-dev/os2loop/compare/1.4.3...1.5.0
